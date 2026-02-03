@@ -1,0 +1,29 @@
+# MB IT SKILL INSTITUTE - Robots.txt
+# Updated: 2026-01-31
+
+User-agent: *
+Allow: /
+Allow: /index.html
+Allow: /assets/
+Allow: /style.css
+Allow: /script.js
+
+# Disallow admin and private areas
+Disallow: /admin_dashboard.php
+Disallow: /admin_login.php
+Disallow: /admin_api.php
+Disallow: /db_connect.php
+Disallow: /auth.php
+Disallow: /email_config.php
+Disallow: /submit_enrollment.php
+Disallow: /debug_mail.php
+Disallow: /mail_log.txt
+Disallow: /vendor/
+Disallow: /composer.json
+Disallow: /composer.lock
+
+# Sitemap location
+Sitemap: https://www.mbitskillinstitute.com/sitemap.xml
+
+# Crawl-delay for better server performance
+Crawl-delay: 1
